@@ -1,0 +1,217 @@
+Created by PLY version 3.11 (http://www.dabeaz.com/ply)
+
+Grammar
+
+Rule 0     S' -> inicio
+Rule 1     inicio -> LBRACKET registros RBRACKET
+Rule 2     registros -> objeto
+Rule 3     registros -> objeto COMMA registros
+Rule 4     objeto -> LBRACE miembros RBRACE
+Rule 5     miembros -> par
+Rule 6     miembros -> par COMMA miembros
+Rule 7     par -> STRING COLON valor
+Rule 8     valor -> STRING
+Rule 9     valor -> NUMBER
+Rule 10    valor -> objeto
+
+Terminals, with rules where they appear
+
+COLON                : 7
+COMMA                : 3 6
+LBRACE               : 4
+LBRACKET             : 1
+NUMBER               : 9
+RBRACE               : 4
+RBRACKET             : 1
+STRING               : 7 8
+error                : 
+
+Nonterminals, with rules where they appear
+
+inicio               : 0
+miembros             : 4 6
+objeto               : 2 3 10
+par                  : 5 6
+registros            : 1 3
+valor                : 7
+
+Parsing method: LALR
+
+state 0
+
+    (0) S' -> . inicio
+    (1) inicio -> . LBRACKET registros RBRACKET
+
+    LBRACKET        shift and go to state 2
+
+    inicio                         shift and go to state 1
+
+state 1
+
+    (0) S' -> inicio .
+
+
+
+state 2
+
+    (1) inicio -> LBRACKET . registros RBRACKET
+    (2) registros -> . objeto
+    (3) registros -> . objeto COMMA registros
+    (4) objeto -> . LBRACE miembros RBRACE
+
+    LBRACE          shift and go to state 5
+
+    registros                      shift and go to state 3
+    objeto                         shift and go to state 4
+
+state 3
+
+    (1) inicio -> LBRACKET registros . RBRACKET
+
+    RBRACKET        shift and go to state 6
+
+
+state 4
+
+    (2) registros -> objeto .
+    (3) registros -> objeto . COMMA registros
+
+    RBRACKET        reduce using rule 2 (registros -> objeto .)
+    COMMA           shift and go to state 7
+
+
+state 5
+
+    (4) objeto -> LBRACE . miembros RBRACE
+    (5) miembros -> . par
+    (6) miembros -> . par COMMA miembros
+    (7) par -> . STRING COLON valor
+
+    STRING          shift and go to state 10
+
+    miembros                       shift and go to state 8
+    par                            shift and go to state 9
+
+state 6
+
+    (1) inicio -> LBRACKET registros RBRACKET .
+
+    $end            reduce using rule 1 (inicio -> LBRACKET registros RBRACKET .)
+
+
+state 7
+
+    (3) registros -> objeto COMMA . registros
+    (2) registros -> . objeto
+    (3) registros -> . objeto COMMA registros
+    (4) objeto -> . LBRACE miembros RBRACE
+
+    LBRACE          shift and go to state 5
+
+    objeto                         shift and go to state 4
+    registros                      shift and go to state 11
+
+state 8
+
+    (4) objeto -> LBRACE miembros . RBRACE
+
+    RBRACE          shift and go to state 12
+
+
+state 9
+
+    (5) miembros -> par .
+    (6) miembros -> par . COMMA miembros
+
+    RBRACE          reduce using rule 5 (miembros -> par .)
+    COMMA           shift and go to state 13
+
+
+state 10
+
+    (7) par -> STRING . COLON valor
+
+    COLON           shift and go to state 14
+
+
+state 11
+
+    (3) registros -> objeto COMMA registros .
+
+    RBRACKET        reduce using rule 3 (registros -> objeto COMMA registros .)
+
+
+state 12
+
+    (4) objeto -> LBRACE miembros RBRACE .
+
+    COMMA           reduce using rule 4 (objeto -> LBRACE miembros RBRACE .)
+    RBRACKET        reduce using rule 4 (objeto -> LBRACE miembros RBRACE .)
+    RBRACE          reduce using rule 4 (objeto -> LBRACE miembros RBRACE .)
+
+
+state 13
+
+    (6) miembros -> par COMMA . miembros
+    (5) miembros -> . par
+    (6) miembros -> . par COMMA miembros
+    (7) par -> . STRING COLON valor
+
+    STRING          shift and go to state 10
+
+    par                            shift and go to state 9
+    miembros                       shift and go to state 15
+
+state 14
+
+    (7) par -> STRING COLON . valor
+    (8) valor -> . STRING
+    (9) valor -> . NUMBER
+    (10) valor -> . objeto
+    (4) objeto -> . LBRACE miembros RBRACE
+
+    STRING          shift and go to state 16
+    NUMBER          shift and go to state 18
+    LBRACE          shift and go to state 5
+
+    valor                          shift and go to state 17
+    objeto                         shift and go to state 19
+
+state 15
+
+    (6) miembros -> par COMMA miembros .
+
+    RBRACE          reduce using rule 6 (miembros -> par COMMA miembros .)
+
+
+state 16
+
+    (8) valor -> STRING .
+
+    COMMA           reduce using rule 8 (valor -> STRING .)
+    RBRACE          reduce using rule 8 (valor -> STRING .)
+
+
+state 17
+
+    (7) par -> STRING COLON valor .
+
+    COMMA           reduce using rule 7 (par -> STRING COLON valor .)
+    RBRACE          reduce using rule 7 (par -> STRING COLON valor .)
+
+
+state 18
+
+    (9) valor -> NUMBER .
+
+    COMMA           reduce using rule 9 (valor -> NUMBER .)
+    RBRACE          reduce using rule 9 (valor -> NUMBER .)
+
+
+state 19
+
+    (10) valor -> objeto .
+
+    COMMA           reduce using rule 10 (valor -> objeto .)
+    RBRACE          reduce using rule 10 (valor -> objeto .)
+

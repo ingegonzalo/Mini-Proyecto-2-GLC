@@ -1,0 +1,21 @@
+id, nombre, correo, dirección{calle, estado}
+1, Alejandro Gómez, alejandro.gomez@example.com, {Av. Reforma 123, CDMX}
+2, Sofía Hernández, sofia.hdez@example.com, {Calle 5 #45, Jalisco}
+3, Carlos Mendoza, carlos.m@example.com, {Blvd. Juárez 789, Nuevo León}
+4, Ana Valeria Torres, ana.torres@example.com, {Av. Chapultepec 456, Jalisco}
+5, Luis Fernando Ortiz, luis.ortiz@example.com, {Calle Mineros 12, Zacatecas}
+6, María Elena Ríos, elena.rios@example.com, {Av. Insurgentes Sur 890, CDMX}
+7, Javier López, javi.lopez@example.com, {Calle 14 #234, Yucatán}
+8, Lucía Fernández, lucia.f@example.com, {Av. Colón 567, Jalisco}
+9, Ricardo Castro, rcastro@example.com, {Calzada del Valle 321, Nuevo León}
+10, Daniela Morales, daniela.m@example.com, {Av. Patria 987, Jalisco}
+11, Eduardo Ramos, edu.ramos@example.com, {Calle de la Cruz 55, Querétaro}
+12, Gabriela Ruiz, gaby.ruiz@example.com, {Paseo de los Leones 44, Nuevo León}
+13, Miguel Ángel Silva, miguel.silva@example.com, {Av. Hidalgo 101, Estado de México}
+14, Patricia Jiménez, patty.j@example.com, {Calle Serdán 67, Puebla}
+15, Jorge Alberto Vega, jorge.vega@example.com, {Av. Tecnológico 1200, Chihuahua}
+16, Natalia Herrera, natalia.h@example.com, {Calle 60 #410, Yucatán}
+17, Andrés Villanueva, andres.v@example.com, {Av. Universidad 543, CDMX}
+18, Mónica Delgado, monica.d@example.com, {Calle Zaragoza 88, Coahuila}
+19, Roberto Esquivel, roberto.e@example.com, {Blvd. Kino 23, Sonora}
+20, Claudia Salinas, claudia.s@example.com, {Av. Vallarta 3300, Jalisco}

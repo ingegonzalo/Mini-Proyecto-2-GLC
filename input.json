@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "nombre": "Alejandro Gómez",
+    "correo": "alejandro.gomez@example.com",
+    "direccion": {
+      "calle": "Av. Reforma 123",
+      "estado": "CDMX"
+    }
+  },
+  {
+    "id": 2,
+    "nombre": "Sofía Hernández",
+    "correo": "sofia.hdez@example.com",
+    "direccion": {
+      "calle": "Calle 5 #45",
+      "estado": "Jalisco"
+    }
+  },
+  {
+    "id": 3,
+    "nombre": "Carlos Mendoza",
+    "correo": "carlos.m@example.com",
+    "direccion": {
+      "calle": "Blvd. Juárez 789",
+      "estado": "Nuevo León"
+    }
+  },
+  {
+    "id": 4,
+    "nombre": "Ana Valeria Torres",
+    "correo": "ana.torres@example.com",
+    "direccion": {
+      "calle": "Av. Chapultepec 456",
+      "estado": "Jalisco"
+    }
+  },
+  {
+    "id": 5,
+    "nombre": "Luis Fernando Ortiz",
+    "correo": "luis.ortiz@example.com",
+    "direccion": {
+      "calle": "Calle Mineros 12",
+      "estado": "Zacatecas"
+    }
+  },
+  {
+    "id": 6,
+    "nombre": "María Elena Ríos",
+    "correo": "elena.rios@example.com",
+    "direccion": {
+      "calle": "Av. Insurgentes Sur 890",
+      "estado": "CDMX"
+    }
+  },
+  {
+    "id": 7,
+    "nombre": "Javier López",
+    "correo": "javi.lopez@example.com",
+    "direccion": {
+      "calle": "Calle 14 #234",
+      "estado": "Yucatán"
+    }
+  },
+  {
+    "id": 8,
+    "nombre": "Lucía Fernández",
+    "correo": "lucia.f@example.com",
+    "direccion": {
+      "calle": "Av. Colón 567",
+      "estado": "Jalisco"
+    }
+  },
+  {
+    "id": 9,
+    "nombre": "Ricardo Castro",
+    "correo": "rcastro@example.com",
+    "direccion": {
+      "calle": "Calzada del Valle 321",
+      "estado": "Nuevo León"
+    }
+  },
+  {
+    "id": 10,
+    "nombre": "Daniela Morales",
+    "correo": "daniela.m@example.com",
+    "direccion": {
+      "calle": "Av. Patria 987",
+      "estado": "Jalisco"
+    }
+  },
+  {
+    "id": 11,
+    "nombre": "Eduardo Ramos",
+    "correo": "edu.ramos@example.com",
+    "direccion": {
+      "calle": "Calle de la Cruz 55",
+      "estado": "Querétaro"
+    }
+  },
+  {
+    "id": 12,
+    "nombre": "Gabriela Ruiz",
+    "correo": "gaby.ruiz@example.com",
+    "direccion": {
+      "calle": "Paseo de los Leones 44",
+      "estado": "Nuevo León"
+    }
+  },
+  {
+    "id": 13,
+    "nombre": "Miguel Ángel Silva",
+    "correo": "miguel.silva@example.com",
+    "direccion": {
+      "calle": "Av. Hidalgo 101",
+      "estado": "Estado de México"
+    }
+  },
+  {
+    "id": 14,
+    "nombre": "Patricia Jiménez",
+    "correo": "patty.j@example.com",
+    "direccion": {
+      "calle": "Calle Serdán 67",
+      "estado": "Puebla"
+    }
+  },
+  {
+    "id": 15,
+    "nombre": "Jorge Alberto Vega",
+    "correo": "jorge.vega@example.com",
+    "direccion": {
+      "calle": "Av. Tecnológico 1200",
+      "estado": "Chihuahua"
+    }
+  },
+  {
+    "id": 16,
+    "nombre": "Natalia Herrera",
+    "correo": "natalia.h@example.com",
+    "direccion": {
+      "calle": "Calle 60 #410",
+      "estado": "Yucatán"
+    }
+  },
+  {
+    "id": 17,
+    "nombre": "Andrés Villanueva",
+    "correo": "andres.v@example.com",
+    "direccion": {
+      "calle": "Av. Universidad 543",
+      "estado": "CDMX"
+    }
+  },
+  {
+    "id": 18,
+    "nombre": "Mónica Delgado",
+    "correo": "monica.d@example.com",
+    "direccion": {
+      "calle": "Calle Zaragoza 88",
+      "estado": "Coahuila"
+    }
+  },
+  {
+    "id": 19,
+    "nombre": "Roberto Esquivel",
+    "correo": "roberto.e@example.com",
+    "direccion": {
+      "calle": "Blvd. Kino 23",
+      "estado": "Sonora"
+    }
+  },
+  {
+    "id": 20,
+    "nombre": "Claudia Salinas",
+    "correo": "claudia.s@example.com",
+    "direccion": {
+      "calle": "Av. Vallarta 3300",
+      "estado": "Jalisco"
+    }
+  }
+]
